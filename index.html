@@ -5,498 +5,310 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KEC Restaurant</title>
     <link rel="stylesheet" href="food.css">
-    <script src="scriptfood.js"></script>
+    <script src="scriptfood.js" defer></script>
 </head>
 <body>
+
     <div class="head">
-        <h1>🍽️KEC RESTAURANT</h1>
+        <h1>🍽️ KEC RESTAURANT</h1>
+
         <div class="navbar">
-         <a href="#">Home</a>
-        <a href="#">Menu</a>
-        <a href="#">Service</a>
-        <a href="#">Contact</a>
-        <!-- navbar create -->
-        
-        <button type onclick="online()">Order Online</button></div>
-        <!-- start the online ordering process -->
-        <p div id="add"></p>
-        <!-- placeholder to display the messages -->
-        <div class="head2">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart-section">Cart</a>
+            <a href="#reviews">Reviews</a>
+            <button type="button" onclick="online()">Order Online</button>
+        </div>
+
+        <p id="add"></p>
+
+        <div class="head2" id="home">
             <h2>Taste the Tradition</h2>
             <p>Delicious Food Made Fresh Daily</p>
-           <a href="menu.html" ><button type="button">View a Menu</button></a>
-           <a href="form.html"><button type = "button">Book a table</button></a>
-            <!-- this is only button, No function yet, can be linked later. -->
+            <a href="menu.html"><button type="button">View a Menu</button></a>
+            <a href="form.html"><button type="button">Book a table</button></a>
         </div>
     </div>
-    <div class="our">
-    <!-- this is div container -->
-    <h2><u>Our Specials</u></h2>
-    <!-- this is second heading section  and our specials container-->
-    <p>_______Chef Recommendation_________</p>
-    <!-- description text inside div -->
+
+    <!-- Our Specials -->
+    <div class="our" id="menu">
+        <h2>Our Specials</h2>
+        <p>Chef Recommendation</p>
     </div>
+
     <div class="allitem">
-        <!-- individual special item block -->
         <div class="item1">
-            <!-- first special item -->
-            <img height="200" width = "250" src="pizza-jpg.jpg">
-            <!--image of pizza  -->
-           <p>Pizza - ₹250</p>
-           <!-- special item name -->
-            <button  onclick="addToCart('Pizza', 250)">Add to cart</button>
-            <!--when the user click button, Adds the pizza item to the cart -->
+            <img src="pizza-jpg.jpg" alt="Pizza">
+            <p>Pizza - ₹250</p>
+            <button type="button" onclick="addToCart('Pizza', 250)">Add to cart</button>
         </div>
         <div class="item2">
-            <!-- second special item -->
-           <img height="200" width = "250"src="burger.jpg">
-           <!-- image of burger -->
-           <p>Burger - ₹90</p>
-           <!-- special item name -->
-            <button  onclick="addToCart('Burger', 90)">Add to cart</button>
-             <!--when the user click button, Adds the burger item to the cart -->
+            <img src="burger.jpg" alt="Burger">
+            <p>Burger - ₹90</p>
+            <button type="button" onclick="addToCart('Burger', 90)">Add to cart</button>
         </div>
         <div class="item3">
-            <!-- third special item -->
-            <img height="200" width = "250" src="white-sause-pasta.jpg">
-            <!-- image of white sause pasta -->
+            <img src="white-sause-pasta.jpg" alt="White sauce pasta">
             <p>White Sauce Pasta - ₹150</p>
-            <!-- special item name -->
-            <button  onclick="addToCart('White Sauce Pasta' , 150)">Add to cart</button>
-             <!--when the user click button, Adds the  White Sauce Pasta item to the cart -->
+            <button type="button" onclick="addToCart('White Sauce Pasta', 150)">Add to cart</button>
         </div>
         <div class="item4">
-            <!-- fourth special item -->
-            <img height="200" width="250" src="noodles.jpg">
-           <!-- image of noodles -->
-            <p>Noodles -  ₹180</p>
-            <!-- special item name -->
-            <button  onclick="addToCart('Noodles', 180)">Add to cart</button>
-             <!--when the user click button, Adds the noodles item to the cart -->
+            <img src="noodles.jpg" alt="Noodles">
+            <p>Noodles - ₹180</p>
+            <button type="button" onclick="addToCart('Noodles', 180)">Add to cart</button>
         </div>
         <div class="item5">
-            <!-- fifth special item -->
-            <img height="200" width = "250" src="choco lava.jpg">
-            <!-- image of choco lava cake -->
+            <img src="choco lava.jpg" alt="Choco lava cake">
             <p>Choco Lava Cake - ₹120</p>
-            <!-- special item name -->
-             <button  onclick="addToCart('choco lava cake', 120)">Add to cart</button>
-              <!--when the user click button, Adds the choco lava cake item to the cart -->
+            <button type="button" onclick="addToCart('Choco Lava Cake', 120)">Add to cart</button>
         </div>
     </div>
-    <!-- end of the our specials container -->
-     <div class="head1"><h2><u>Veg starters</u></h2></div>
-     <!-- this is veg starters container -->
+
+    <!-- Veg Starters -->
+    <div class="head1"><h2>Veg Starters</h2></div>
     <div class="starters">
-        <!-- individuals veg starters block -->
         <div class="s1">
-            <!-- first container veg starter -->
-           <img  height="200" width = "250" src="veg roll.jpg">
-           <!-- spring roll image -->
-           <p>Veg Spring Roll - ₹120</p>
-           <!-- veg starter name -->
-            <button onclick="addToCart('Veg Spring Roll', 120)">Add to cart</button>
-             <!--when the user click button, Adds the spring roll item to the cart -->
+            <img src="veg roll.jpg" alt="Veg spring roll">
+            <p>Veg Spring Roll - ₹120</p>
+            <button type="button" onclick="addToCart('Veg Spring Roll', 120)">Add to cart</button>
         </div>
-          <div class="s2">
-            <!-- second container veg starters -->
-           <img height="200" width="250"src="panner tikka.jpg">
-            <!-- paneer tikka immage -->
-           <p>Paneer Tikka - ₹180</p>
-           <!-- veg starter name -->
-            <button onclick="addToCart('Paneer Tikka', 180)">Add to cart</button>
-            <!--when the user click button, Adds the paneer tikka item to the cart -->
+        <div class="s2">
+            <img src="panner tikka.jpg" alt="Paneer tikka">
+            <p>Paneer Tikka - ₹180</p>
+            <button type="button" onclick="addToCart('Paneer Tikka', 180)">Add to cart</button>
         </div>
-          <div class="s3">
-            <!--third container veg starters  -->
-           <img height="200" width="250" src="french.jpg">
-           <!-- french fries image -->
-           <p>French Fries - ₹100</p>
-            <!-- veg starter name -->
-            <button onclick="addToCart('French Fries', 100)">Add to cart</button>
-            <!--when the user click button, Adds the french fries item to the cart -->
+        <div class="s3">
+            <img src="french.jpg" alt="French fries">
+            <p>French Fries - ₹100</p>
+            <button type="button" onclick="addToCart('French Fries', 100)">Add to cart</button>
         </div>
-          <div class="s4">
-            <!-- fourth container veg starters -->
-           <img height="200" width="250"src = "veg manchurian.jpg">
-            <!-- veg manchurian image -->
-           <p>Veg Manchurian - ₹200</p>
-            <!-- veg starter name -->
-            <button onclick="addToCart('Veg Manchurian', 200)">Add to cart</button>
-              <!--when the user click button, Adds the veg manchurian item to the cart -->
+        <div class="s4">
+            <img src="veg manchurian.jpg" alt="Veg manchurian">
+            <p>Veg Manchurian - ₹200</p>
+            <button type="button" onclick="addToCart('Veg Manchurian', 200)">Add to cart</button>
         </div>
-          <div class="s5">
-            <!-- fifth container veg starters -->
-            <img height="200" width="250"src = "garlic.jpg">
-             <!-- garlic bread image -->
+        <div class="s5">
+            <img src="garlic.jpg" alt="Garlic bread">
             <p>Garlic Bread - ₹90</p>
-            <!-- veg starter name -->
-            <button onclick="addToCart('Garlic Bread', 90)">Add to cart</button>
-              <!--when the user click button, Adds the garlic bread item to the cart -->
+            <button type="button" onclick="addToCart('Garlic Bread', 90)">Add to cart</button>
         </div>
     </div>
-    <!-- end of the veg starter container -->
-     <div class="head2"><h2><u>Non-veg starters</u></h2></div>
-     <!-- this is non veg starters container -->
+
+    <!-- Non-Veg Starters -->
+    <div class="head1"><h2>Non-Veg Starters</h2></div>
     <div class="non-veg-starters">
-        <!-- individual non veg starters -->
         <div class="nv1">
-            <!-- first non veg containers -->
-            <img height="200" width="250" src="chicken wings.jpg">
-            <!-- chicken wings image -->
-            <p>Chicken wings - ₹200</p>
-            <!-- non veg starter name -->
-            <button onclick="addToCart('Chicken wings', 200)">Add to cart</button>
-            <!--when the user click button, Adds the chicken wings item to the cart -->
+            <img src="chicken wings.jpg" alt="Chicken wings">
+            <p>Chicken Wings - ₹200</p>
+            <button type="button" onclick="addToCart('Chicken Wings', 200)">Add to cart</button>
         </div>
-        
-    <div class="nv2">
-        <!-- second non veg container -->
-        <img height="200" width="250" src="chicken tikka.jpg">
-        <!-- chicken tikka image -->
-        <p>Chicken Tikka - ₹180</p>
-        <!-- non veg starter name -->
-        <button onclick="addToCart('Chicken Tikka', 180)">Add to cart</button>
-        <!--when the user click button, Adds the chicken tikka item to the cart -->
+        <div class="nv2">
+            <img src="chicken tikka.jpg" alt="Chicken tikka">
+            <p>Chicken Tikka - ₹180</p>
+            <button type="button" onclick="addToCart('Chicken Tikka', 180)">Add to cart</button>
+        </div>
+        <div class="nv3">
+            <img src="fish finger.jpg" alt="Fish finger">
+            <p>Fish Finger - ₹200</p>
+            <button type="button" onclick="addToCart('Fish Finger', 200)">Add to cart</button>
+        </div>
+        <div class="nv4">
+            <img src="chicken lolipop.jpg" alt="Chicken lollipop">
+            <p>Chicken Lollipop - ₹250</p>
+            <button type="button" onclick="addToCart('Chicken Lollipop', 250)">Add to cart</button>
+        </div>
+        <div class="nv5">
+            <img src="egg devil.jpg" alt="Egg devil">
+            <p>Egg Devil - ₹120</p>
+            <button type="button" onclick="addToCart('Egg Devil', 120)">Add to cart</button>
+        </div>
     </div>
-    <div class="nv3">
-        <img height="200" width="250" src="fish finger.jpg">
-        <!-- third non veg container -->
-        <p>Fish Finger - ₹200</p>
-        <!-- non veg starter name -->
-        <button onclick="addToCart('Fish Finger', 200)">Add to cart</button>
-        <!--when the user click button, Adds the fish finger item to the cart -->
-    </div>
-    <div class="nv4">
-        <!-- fourth non veg container -->
-        <img height="200" width="250" src="chicken lolipop.jpg">
-        <!-- chicken lolipop image -->
-        <p>Chicken Lolipop - ₹250</p>
-        <!-- non veg starter name -->
-        <button onclick="addToCart('Chicken Lolipop', 250)">Add to cart</button>
-        <!--when the user click button, Adds the chicken lolipop item to the cart -->
-    </div>
-    <div class="nv5">
-        <!-- fifth non veg container -->
-        <img height="200" width="250" src="egg devil.jpg">
-        <!-- egg devil image -->
-        <p>Egg Devil - ₹120</p>
-        <!-- non veg starter name -->
-        <button onclick="addToCart('Egg Devil', 120)">Add to cart </button>
-        <!--when the user click button, Adds the egg devil item to the cart -->
-    </div>
-    </div>
-    <!-- end of the non veg starters container -->
-     <div class="head3"><h2><u>veg Main-Course</u></h2></div>
-     <!-- this is veg main course  container -->
+
+    <!-- Veg Main Course -->
+    <div class="head3"><h2>Veg Main Course</h2></div>
     <div class="vegm">
-        <!-- individual veg main course container -->
         <div class="vg1">
-            <!-- first veg main course container-->
-            <img height="200" width="250" src="paneer butter masala.jpg">
-            <!-- paneer butter masala image -->
+            <img src="paneer butter masala.jpg" alt="Paneer butter masala">
             <p>Paneer Butter Masala - ₹300</p>
-            <!-- veg main course name -->
-            <button onclick="addToCart('Paneer Butter Masala', 300)">Add to cart</button>
-            <!--when the user click button, Adds the paneer butter masala item to the cart -->
+            <button type="button" onclick="addToCart('Paneer Butter Masala', 300)">Add to cart</button>
         </div>
-         <div class="vg2">
-            <!-- second veg main course container -->
-            <img height="200" width="250" src="butter pandeer.jpg">
-            <!-- sahi paneer image -->
+        <div class="vg2">
+            <img src="butter pandeer.jpg" alt="Sahi paneer">
             <p>Sahi Paneer - ₹350</p>
-             <!-- veg main course name -->
-            <button onclick="addToCart('Sahi Paneer',350)">Add to cart</button>
-             <!--when the user click button, Adds the sahi paneer item to the cart -->
+            <button type="button" onclick="addToCart('Sahi Paneer', 350)">Add to cart</button>
         </div>
-         <div class="vg3">
-            <!-- third veg main course container -->
-            <img height="200" width="250" src="tadka with rice.jpg">
-            <!-- dal tadka with jeera rice image -->
+        <div class="vg3">
+            <img src="tadka with rice.jpg" alt="Dal tadka with jeera rice">
             <p>Dal Tadka with Jeera Rice - ₹350</p>
-             <!-- veg main course name -->
-            <button onclick="addToCart('Dal Tadka with Jeera Rice', 350)">Add to cart</button>
-             <!--when the user click button, Adds the dal tadka with jeera rice item to the cart -->
+            <button type="button" onclick="addToCart('Dal Tadka with Jeera Rice', 350)">Add to cart</button>
         </div>
-         <div class="vg4">
-            <!-- fourth veg main course container -->
-            <img height="200" width="250" src="briyani.jpg">
-            <!-- veg briyani image -->
+        <div class="vg4">
+            <img src="briyani.jpg" alt="Veg biryani">
             <p>Veg Biryani - ₹250</p>
-             <!-- veg main course name -->
-            <button onclick="addToCart('Veg Biryani', 250)">Add to cart</button>
-             <!--when the user click button, Adds the veg briyani item to the cart -->
+            <button type="button" onclick="addToCart('Veg Biryani', 250)">Add to cart</button>
         </div>
-         <div class="vg5">
-            <!-- fifth veg main course container -->
-            <img height="200" width="250" src="veg curry.jpg">
-           <!-- mix veg curry image -->
+        <div class="vg5">
+            <img src="veg curry.jpg" alt="Mix veg curry">
             <p>Mix Veg Curry - ₹300</p>
-             <!-- veg main course name -->
-            <button onclick="addToCart('Mix Veg Curry', 300)">Add to cart</button>
-            <!--when the user click button, Adds the mix veg curry item to the cart -->
+            <button type="button" onclick="addToCart('Mix Veg Curry', 300)">Add to cart</button>
         </div>
     </div>
-    <!-- end of the veg main course container -->
-    <div class="head4"><h2><u>Non-veg Main-Course</u></h2></div>
-    <!--this is non veg main course container  -->
+
+    <!-- Non-Veg Main Course -->
+    <div class="head4"><h2>Non-Veg Main Course</h2></div>
     <div class="nonm">
-        <!-- individual non veg main course container -->
         <div class="non1">
-            <!-- first non veg main course container-->
-           <img height="200" width="250" src="butter chicken.jpg">
-           <!-- butter chicken image -->
-           <p>Butter Chicken - ₹300</p> 
-           <!-- non veg main course name -->
-           <button onclick="addToCart('Butter Chicken', 300)">Add to cart</button>
-            <!--when the user click button, Adds the butter chicken item to the cart -->
+            <img src="butter chicken.jpg" alt="Butter chicken">
+            <p>Butter Chicken - ₹300</p>
+            <button type="button" onclick="addToCart('Butter Chicken', 300)">Add to cart</button>
         </div>
-         <div class="non2">
-             <!-- second non veg main course container-->
-           <img height="200" width="250" src="chicken briyani.jpg">
-           <!-- chicken briyani image -->
-           <p>Chicken Briyani - ₹350</p> 
-            <!-- non veg main course name -->
-           <button onclick="addToCart('Chicken Biryani', 350)">Add to cart</button>
-            <!--when the user click button, Adds the chicken briyani item to the cart -->
+        <div class="non2">
+            <img src="chicken briyani.jpg" alt="Chicken biryani">
+            <p>Chicken Biryani - ₹350</p>
+            <button type="button" onclick="addToCart('Chicken Biryani', 350)">Add to cart</button>
         </div>
-         <div class="non3">
-             <!-- third non veg main course container-->
-           <img height="200" width="250" src="fish curry.jpg">
-           <!-- fish curry image-->
-           <p>Fish Curry - ₹300</p> 
-            <!-- non veg main course name -->
-           <button onclick="addToCart('Fish Curry', 300)">Add to cart</button>
-            <!--when the user click button, Adds the fish curry item to the cart -->
+        <div class="non3">
+            <img src="fish curry.jpg" alt="Fish curry">
+            <p>Fish Curry - ₹300</p>
+            <button type="button" onclick="addToCart('Fish Curry', 300)">Add to cart</button>
         </div>
-         <div class="non4">
-             <!-- fourth non veg main course container-->
-           <img height="200" width="250" src="egg curry.jpg">
-          <!-- egg curry image -->
-           <p>Egg Curry - ₹250</p> 
-            <!-- non veg main course name -->
-           <button onclick="addToCart('Egg Curry', 250)">Add to cart</button>
-            <!--when the user click button, Adds the egg curry item to the cart -->
+        <div class="non4">
+            <img src="egg curry.jpg" alt="Egg curry">
+            <p>Egg Curry - ₹250</p>
+            <button type="button" onclick="addToCart('Egg Curry', 250)">Add to cart</button>
         </div>
-         <div class="non5">
-             <!-- fifth non veg main course container-->
-           <img height="200" width="250" src="parwanmasala.jpg">
-           <!-- prawans masala image -->
-           <p>Prawans Masala - ₹300</p>
-            <!-- non veg main course name --> 
-           <button onclick="addToCart('Prawans Masala', 300)">Add to cart</button>
-            <!--when the user click button, Adds the prawwans masale item to the cart -->
+        <div class="non5">
+            <img src="parwanmasala.jpg" alt="Prawns masala">
+            <p>Prawns Masala - ₹300</p>
+            <button type="button" onclick="addToCart('Prawns Masala', 300)">Add to cart</button>
         </div>
     </div>
-    <!-- end of the non veg main course container -->
-    <div class="head5"><h2><u>Tandoor Treats</u></h2></div>
-    <!-- this is tandoor treats container -->
+
+    <!-- Tandoor Treats -->
+    <div class="head5"><h2>Tandoor Treats</h2></div>
     <div class="tan">
-        <!-- individual tandoor treats container -->
         <div class="t1">
-            <!-- first tandoor treats container -->
-         <img height="200" width="250" src="butternaan.jpg">
-         <!-- butter naan image -->
-         <p>Butter Naan - ₹70</p>
-         <!-- tandoor treats name -->
-         <button onclick="addToCart('Butter Naan', 70)">Add to cart</button>
-         <!--when the user click button, Adds the butter naan item to the cart -->
+            <img src="butternaan.jpg" alt="Butter naan">
+            <p>Butter Naan - ₹70</p>
+            <button type="button" onclick="addToCart('Butter Naan', 70)">Add to cart</button>
+        </div>
+        <div class="t2">
+            <img src="garlic naam.jpg" alt="Garlic naan">
+            <p>Garlic Naan - ₹75</p>
+            <button type="button" onclick="addToCart('Garlic Naan', 75)">Add to cart</button>
+        </div>
+        <div class="t3">
+            <img src="plain naamn.jpg" alt="Plain naan">
+            <p>Plain Naan - ₹60</p>
+            <button type="button" onclick="addToCart('Plain Naan', 60)">Add to cart</button>
+        </div>
+        <div class="t4">
+            <img src="tandoori roti.jpg" alt="Tandoori roti">
+            <p>Tandoori Roti - ₹50</p>
+            <button type="button" onclick="addToCart('Tandoori Roti', 50)">Add to cart</button>
+        </div>
+        <div class="t5">
+            <img src="paratha.jpg" alt="Laccha paratha">
+            <p>Laccha Paratha - ₹95</p>
+            <button type="button" onclick="addToCart('Laccha Paratha', 95)">Add to cart</button>
+        </div>
     </div>
-     <div class="t2">
-         <!-- second tandoor treats container -->
-         <img height="200" width="250" src="garlic naam.jpg">
-         <!-- garlic naan image -->
-         <p>Garlic Naan - ₹75</p>
-         <!-- tandoor treats name -->
-         <button onclick="addToCart('Garlic Naan', 75)">Add to cart</button>
-         <!--when the user click button, Adds the garlic naan item to the cart -->
-    </div>
-     <div class="t3">
-         <!-- third tandoor treats container -->
-         <img height="200" width="250" src="plain naamn.jpg">
-         <!-- plain naan image -->
-         <p>Plain Naan - ₹60</p>
-         <!-- tandoor treats name -->
-         <button onclick="addToCart('Plain Naan', 60)">Add to cart</button>
-         <!--when the user click button, Adds the plain naan item to the cart -->
-    </div>
-     <div class="t4">
-         <!-- fourth tandoor treats container -->
-         <img height="200" width="250" src="tandoori roti.jpg">
-         <!-- tandoori roti image -->
-         <p>Tandoori Roti - ₹50</p>
-         <!-- tandoor treats name -->
-         <button onclick="addToCart('Tandoori Roti', 50)">Add to cart</button>
-         <!--when the user click button, Adds the tandoor treats item to the cart -->
-    </div>
-     <div class="t5">
-         <!-- fifth tandoor treats container -->
-         <img height="200" width="250" src="paratha.jpg">
-         <!-- laccha paratha image -->
-         <p>Laccha Paratha - ₹95</p>
-         <!-- tandoor treats name -->
-         <button onclick="addToCart('Laccha Paratha', 95)">Add to cart</button>
-         <!--when the user click button, Adds the laccha paratha item to the cart -->
-    </div>
-    </div>
-    <!-- end of the tandoor treat container -->
-    <div class="head6"><h2><u>Desserts</u></h2></div>
-    <!-- this is deserts container -->
+
+    <!-- Desserts -->
+    <div class="head6"><h2>Desserts</h2></div>
     <div class="des">
-        <!-- individual desert container -->
-     <div class="d1">
-        <!-- first desert container -->
-        <img height="200" width="250" src="gulab jamun.jpg">
-        <!-- gulab jamun image -->
-        <p>Gulab Jamun - ₹15</p>
-        <!-- desert name -->
-        <button onclick="addToCart('Gulab Jamun', 15)">Add to cart</button>
-        <!--when the user click button, Adds the gulab jamun item to the cart -->
+        <div class="d1">
+            <img src="gulab jamun.jpg" alt="Gulab jamun">
+            <p>Gulab Jamun - ₹15</p>
+            <button type="button" onclick="addToCart('Gulab Jamun', 15)">Add to cart</button>
+        </div>
+        <div class="d2">
+            <img src="rasmalai.jpg" alt="Rasmalai">
+            <p>Rasmalai - ₹40</p>
+            <button type="button" onclick="addToCart('Rasmalai', 40)">Add to cart</button>
+        </div>
+        <div class="d3">
+            <img src="cheesecake.jpg" alt="Cheesecake">
+            <p>Cheesecake - ₹60</p>
+            <button type="button" onclick="addToCart('Cheesecake', 60)">Add to cart</button>
+        </div>
+        <div class="d4">
+            <img src="choclatebrownie.jpg" alt="Chocolate brownie with ice cream">
+            <p>Chocolate Brownie with Ice Cream - ₹90</p>
+            <button type="button" onclick="addToCart('Chocolate Brownie with Ice Cream', 90)">Add to cart</button>
+        </div>
+        <div class="d5">
+            <img src="fruit cake.jpg" alt="Fruit cake">
+            <p>Fruit Cake - ₹100</p>
+            <button type="button" onclick="addToCart('Fruit Cake', 100)">Add to cart</button>
+        </div>
     </div>
-     <div class="d2">
-        <!-- second desert container -->
-        <img height="200" width="250" src="rasmalai.jpg">
-        <!-- rasmalai image -->
-        <p>Rasmalai - ₹40</p>
-         <!-- desert name -->
-        <button onclick="addToCart('Rasmalai', 40)">Add to cart</button>
-        <!--when the user click button, Adds the rasmalai item to the cart -->
-    </div>
-    <div class="d3">
-        <!-- third desert container -->
-        <img height="200" width="250" src="cheesecake.jpg">
-        <!-- cheesecake image -->
-        <p>Cheesecake - ₹60</p>
-         <!-- desert name -->
-        <button onclick="addToCart('Cheesecake', 60)">Add to cart</button>
-        <!--when the user click button, Adds the cheesecake item to the cart -->
-    </div>
-     <div class="d4">
-        <!-- fourth desert container -->
-        <img height="200" width="250" src="choclatebrownie.jpg">
-        <!-- choclate brownei with ice creame image -->
-        <p>Choclate Brownie with Ice Creame - ₹90</p>
-         <!-- desert name -->
-        <button onclick="addToCart('Choclate Brownie With Ice creame', 90)">Add to cart</button>
-        <!--when the user click button, Adds the Choclate Brownie With Ice creame item to the cart -->
-    </div>
-     <div class="d5">
-        <!-- fifth desert container -->
-        <img height="200" width="250" src="fruit cake.jpg">
-         <!-- fruit cake image -->
-        <p>Fruit Cake - ₹100</p>
-         <!-- desert name -->
-        <button onclick="addToCart('Fruit Cake', 100)">Add to cart</button>
-        <!--when the user click button, Adds the fruit cake item to the cart -->
-    </div>
-    </div>
-    <!-- end of the desert container -->
-    <div class="head6"><h2><u>Beverages</u></h2></div>
-    <!-- this is the beverages container -->
+
+    <!-- Beverages -->
+    <div class="head6"><h2>Beverages</h2></div>
     <div class="beverage">
-        <!-- individual beverages container -->
         <div class="b1">
-            <!-- first beverage container -->
-            <img height="200" width="250" src="lime soda.jpg">
-            <!-- lime soda image -->
+            <img src="lime soda.jpg" alt="Lime soda">
             <p>Lime Soda - ₹60</p>
-             <!-- beverage name -->
-            <button onclick="addToCart('Lime Soda', 60)">Add to cart</button>
-            <!--when the user click button, Adds the lime soda item to the cart -->
+            <button type="button" onclick="addToCart('Lime Soda', 60)">Add to cart</button>
         </div>
         <div class="b2">
-            <!-- second beverage container -->
-            <img height="200" width="250" src="cold coffee.jpg">
-            <!-- cold coffee image -->
+            <img src="cold coffee.jpg" alt="Cold coffee">
             <p>Cold Coffee - ₹120</p>
-             <!-- beverage name -->
-            <button onclick="addToCart('Cold Coffee', 120 )">Add to cart</button>
-            <!--when the user click button, Adds the Cold coffee item to the cart -->
+            <button type="button" onclick="addToCart('Cold Coffee', 120)">Add to cart</button>
         </div>
         <div class="b3">
-            <!-- third beverage container -->
-            <img height="200" width="250" src="green tea.jpg">
-            <!-- green tea image -->
+            <img src="green tea.jpg" alt="Green tea">
             <p>Green Tea - ₹50</p>
-             <!-- beverage name -->
-            <button onclick="addToCart('Green Tea',50 )">Add to cart</button>
-            <!--when the user click button, Adds the green tea item to the cart -->
+            <button type="button" onclick="addToCart('Green Tea', 50)">Add to cart</button>
         </div>
         <div class="b4">
-            <!-- fourth beverage container -->
-            <img height="200" width="250" src="hot coffee.jpg">
-            <!-- hot coffee image -->
+            <img src="hot coffee.jpg" alt="Hot coffee">
             <p>Hot Coffee - ₹80</p>
-             <!-- beverage name -->
-            <button onclick="addToCart('Hot Coffee', 80 )">Add to cart</button>
-            <!--when the user click button, Adds the hot coffee item to the cart -->
+            <button type="button" onclick="addToCart('Hot Coffee', 80)">Add to cart</button>
         </div>
         <div class="b5">
-            <!-- fifth beverage container -->
-            <img height="200" width="250" src="soft drink image.jpg">
-            <!-- soft drink image -->
+            <img src="soft drink image.jpg" alt="Soft drinks">
             <p>Soft Drinks - ₹40</p>
-            <!-- beverage name -->
-            <button onclick="addToCart('Soft Drinks', 40 )">Add to cart</button>
-            <!--when the user click button, Adds the soft drink item to the cart -->
+            <button type="button" onclick="addToCart('Soft Drinks', 40)">Add to cart</button>
         </div>
     </div>
-    <!-- end of the beverage container -->
-    <div class="final">
-     <!-- cart section container -->
-    <h2>cart</h2>
-    <!-- heading for cart -->
-    <ul id="cart">
-    </ul>
-    <!-- unordered list to display cart items -->
-    <h3>total: <span id="total">0</span></h3>
-    <!-- shows total price, default 0 -->
-    <label>Enter your address - </label>
-    <!-- label for address input -->
-    <input type="text"><br>
-    <!-- text box for user address -->
-    <button onclick="buy()">buy</button>
-     <!-- buy button → calls buy() function -->
-    <p id="result"></p>
-    <!-- placeholder to show result message -->
+
+    <!-- Cart -->
+    <div class="final" id="cart-section">
+        <h2>Cart</h2>
+        <ul id="cart"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <label for="address">Enter your address</label>
+        <input type="text" id="address" name="address" placeholder="House no, street, city">
+
+        <button type="button" onclick="buy()">Buy</button>
+        <p id="result"></p>
     </div>
-    <!-- end of cart section -->
-    <div class="allcr">
-     <!-- customer review section container -->
-     <div class="head7"><h2><u>Customer Review</u></h2></div>
-     <!-- heading for customer reviews -->
-    
-    <div class="cr">
-         <!-- individual review block -->
-        <div class="cr1">
-            <!-- first customer review -->
-            <img height="200" width="250" src="first_customer.jpg">
-             <!-- customer image -->
-            <p>"Paneer Butter Masala was delicious, creamy and perfectly spiced!"</p>
-            <!-- review text -->
-            <span>- Priya Sharma ⭐⭐⭐⭐⭐</span>
-            <!-- reviewer name + rating -->
-        </div>
-        <div class="cr2">
-            <!-- second customer review -->
-            <img height="200" width="250" src="second customer.jpg">
-            <!-- customer image -->
-            <p>"Loved the Butter Chicken, naan was soft and fresh."</p>
-            <!-- review text -->
-            <span>- Rahul Verma ⭐⭐⭐⭐☆</span>
-            <!-- reviewer name + rating -->
-        </div>
-        <div class="cr3">
-            <!-- third customer review -->
-            <img height="200" width="250" src="customer3.jpg">
-            <!-- customer image -->
-            <p>"Quick delivery and great packaging. Will order again!"</p>
-            <!-- review text -->
-            <span>- Sneha Gupta ⭐⭐⭐⭐⭐</span>
-            <!-- reviewer name + rating -->
+
+    <!-- Customer Reviews -->
+    <div class="allcr" id="reviews">
+        <div class="head7"><h2>Customer Review</h2></div>
+
+        <div class="cr">
+            <div class="cr1">
+                <img src="first_customer.jpg" alt="Priya Sharma">
+                <p>"Paneer Butter Masala was delicious, creamy and perfectly spiced!"</p>
+                <span>- Priya Sharma ⭐⭐⭐⭐⭐</span>
+            </div>
+            <div class="cr2">
+                <img src="second customer.jpg" alt="Rahul Verma">
+                <p>"Loved the Butter Chicken, naan was soft and fresh."</p>
+                <span>- Rahul Verma ⭐⭐⭐⭐☆</span>
+            </div>
+            <div class="cr3">
+                <img src="customer3.jpg" alt="Sneha Gupta">
+                <p>"Quick delivery and great packaging. Will order again!"</p>
+                <span>- Sneha Gupta ⭐⭐⭐⭐⭐</span>
+            </div>
         </div>
     </div>
-    </div>
-    
+
 </body>
-</html>    
+</html>
