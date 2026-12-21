@@ -1,69 +1,183 @@
+:root {
+  --gold: #ffd700;
+  --gold-dark: #ffa500;
+  --dark: #0f0f10;
+}
+
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background-image:linear-gradient(rgba(0,0,0,0.5)), url(back1.png);
+  min-height: 100vh;
+  padding-bottom: 48px;
+  background-color: var(--dark);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("back1.png");
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   color: #fff;
-   
+  font-family: "Poppins", Arial, sans-serif;
 }
-button{
-   
-  background-color: #FFD700;   
-  color: #000;                 
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  margin: 10px;      
+
+/* ---------- Back link ---------- */
+
+.back-link {
+  display: inline-block;
+  margin: 16px;
+  padding: 10px 22px;
+  background: var(--gold);
+  color: #000;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
 }
+
+.back-link:hover {
+  background: var(--gold-dark);
+  color: #fff;
+  box-shadow: 0 0 18px rgba(249, 180, 25, 0.7);
+  transform: scale(1.04);
+}
+
+button {
+  padding: 12px 24px;
+  background-color: var(--gold);
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
 button:hover {
-  
-   
-    color: #fff;              /* white text */
+  background: var(--gold-dark);
+  color: #fff;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* ---------- Page heading ---------- */
+
+main {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  padding: 0 16px;
 }
 
 h1 {
-   font-family: 'Dancing Script', cursive;
-  color: #ffd700;
+  margin: 12px 0 28px;
+  font-family: "Dancing Script", cursive;
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+  color: var(--gold);
   text-align: center;
-  font-size: 45px;
-  text-decoration: double;
-}
-.site1,.site2,.site3,.site4{
-  display: flex;
-  flex-direction: row;
-  justify-content: space-around; 
-  align-items: center; 
-  margin-top: 20px;
-  
+  text-decoration: underline double;
 }
 
+/* ---------- Menu columns ---------- */
 
- h2 {
-  font-family: 'Dancing Script', cursive;
-  font-size: 35px;
-  color: white;
-  margin-bottom: 15px;
+.site1,
+.site2,
+.site3,
+.site4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin-top: 24px;
+}
+
+section {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 215, 0, 0.35);
+  border-radius: 14px;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-family: "Dancing Script", cursive;
+  font-size: clamp(1.8rem, 3.5vw, 2.2rem);
+  color: #fff;
   text-align: left;
 }
 
+/* ---------- Food rows ---------- */
 
-.s1,.ns1,.vmc1,.nvmc1,.tt1,.d1,.B1,.e1 {
-   font-family: 'Dancing Script', cursive;
-  font-size: 22px;
-  color: #fff;
-  margin: 8px 0;
+.s1,
+.ns1,
+.vmc1,
+.nvmc1,
+.tt1,
+.d1,
+.B1,
+.e1 {
   display: grid;
-  grid-template-rows: repeat(5, 1fr);
-  gap: 20px; 
+  gap: 10px;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
 }
 
+[class^="item"] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
 
+[class^="item"]:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
 
+[class^="item"] p {
+  margin: 0;
+}
+
+[class^="item"] p:first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.price {
+  flex-shrink: 0;
+  color: var(--gold);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ---------- Phone layout ---------- */
+
+@media (max-width: 760px) {
+  .site1,
+  .site2,
+  .site3,
+  .site4 {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  h1 {
+    margin-bottom: 18px;
+  }
+}
