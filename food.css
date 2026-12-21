@@ -1,614 +1,414 @@
-body{
-    /* background with gradient + image */
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(128,128,128,0.5)),url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG7TntIl1KTsliduRMJBzHUjgmkSaqRbbMDg&s);
-    background-size: cover;         /* image covers full area */
-    background-position: center;    /* image centered */
-    height: 100%;      /* full height */
-    width: 100%;       /* full width */
-}
-.head{
-     /* header section styling */
-    font-family: calibri;
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG7TntIl1KTsliduRMJBzHUjgmkSaqRbbMDg&s);
-    /* header background image */
-    background-repeat: no-repeat;  
-    background-size: cover;         
-    background-position: center; 
-    color: #ffd700;   /* golden text color */
-}
-.head button{
-   /* style for header buttons */
-  background-color: #FFD700;   /* golden background */
-  color: #000;                 /* black text */
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease;        /* smooth hover effect */
+:root {
+  --gold: #ffd700;
+  --orange: #ffa500;
+  --bg: #0f0f10;
+  --surface: #1a1a1c;
+  --surface-2: #222225;
+  --text: #f5f0e6;
+  --muted: #b8b3a7;
+  --border: #333338;
 }
 
-.head button:hover {
-    /* hover effect for header buttons */
-    background-color: #FFA500;   /* orange background */
-    color: #fff;              /* white text */
+* {
+  box-sizing: border-box;
 }
-  
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+/* ---------- Header and hero ---------- */
+
+.head {
+  padding: 24px 16px 60px;
+  color: var(--gold);
+  text-align: center;
+  background-color: #111;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.82)),
+    url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.head h1 {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  letter-spacing: 1px;
+}
+
 .navbar {
-    /* navigation bar styling */
-  position: sticky; /* stays on top */
-  top: 0;             
-  z-index: 1000;      /* always above other elements */
-  background: #1f1f1f;  /* dark background */
-  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 18px;
+  padding: 14px 16px;
+  background: rgba(20, 20, 22, 0.96);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .navbar a {
-  color: #FFD700;     /* golden text */
+  color: var(--gold);
+  font-weight: 700;
   text-decoration: none;
-  margin: 0 15px;
-  font-weight: bold;
+  font-size: 0.95rem;
 }
 
-.navbar a:hover {
-    /* hover effect for links */
-  color: #fff;        
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: #fff;
 }
 
-.head2{
-    /* secondary heading section */
-    font-family: Cursive;
-    text-align: center;
-}
-.our{
-    /* specials section */
-    font-family: cursive;
-    color: #ffd700;
-    text-align: center;
-}
-.allitem{
-    padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr);/* grid layout for items  5 columns*/
-}
-.allitem button{
-     /* item buttons styling */
-    background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-
-}
-.allitem button:hover {
-    /* hover effect for item buttons */
-   background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* item containers */
-.item1{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
+.head2 {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 60px 16px 20px;
+  text-align: center;
 }
 
-.item2{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.item3{
-   padding: 15px;
-   color: #fefefd; 
-   text-align: center;
-}
-.item4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.item5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head1{
-    /* veg starters heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.starters{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr); /* grid for veg starters */
-}
-.starters button{
-  /* starter buttons styling */
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.starters button:hover {
-   /* hover effect for starter buttons */
-   background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* starter item containers */
-.s1{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
+.head2 h2 {
+  margin-bottom: 10px;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  color: var(--gold);
 }
 
-.s2{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.s3{
-   padding: 15px;
-   color: #fefefd; 
-   text-align: center;
-}
-.s4{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.s5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head2{
-    /*non veg starters heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.non-veg-starters{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr); /* grid for non veg starters */
-
-}
-.non-veg-starters button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.non-veg-starters button:hover {
-  background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/*  non veg starter item containers */
-.nv1{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.nv2{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.nv3{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.nv4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.nv5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head3{
-    /* veg main course heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.vegm{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr);  /* grid for veg main course */
-
-}
-.vegm button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.vegm button:hover {
-  background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* veg main course item containers */
-.vg1{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.vg2{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.vg3{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.vg4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.vg5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head4{
-    /*non veg main course heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.nonm{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr);  /* grid for non veg main course */
-
-}
-.nonm button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.nonm button:hover {
-  background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* non veg main course item containers */
-.non1{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.non2{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.non3{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.non4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.non5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head5{
-    /* tandoor treats heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.tan{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr);  /* grid for tandoor treats */
-
-}
-.tan button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.tan button:hover {
-  background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* tandoor treats item containers */
-.t1{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.t2{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.t3{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.t4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.t5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head6{
-    /*  deserts heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.des{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr);  /* grid for deserts */
-
-}
-.des button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.des button:hover {
-  background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* desert item containers */
-.d1{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.d2{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.d3{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.d4{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.d5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
-}
-.head6{
-    /* beverage heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.beverage{
-     padding: 15px;
-    color: #000;
-    display: grid;
-    grid-template-columns: repeat(5,1fr); /* grid for beverage */
-}
-.beverage button{
-  background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-}
-.beverage button:hover {
-   background-color: #FFA500;   
-  color: #fff;              
-             
-}
-/* beverages item containers */
-.b1{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
+.head2 p {
+  margin: 0 0 26px;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
 }
 
-.b2{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
+/* ---------- Buttons ---------- */
+
+button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: var(--gold);
+  color: #000;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
-.b3{
-   padding: 15px;
-   color: #fefefd; 
-   text-align: center;
+
+button:hover {
+  background: var(--orange);
+  color: #fff;
+  transform: translateY(-1px);
 }
-.b4{
-    padding: 15px;
-    color: #fefefd;
-    text-align: center;
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
 }
-.b5{
-     padding: 15px;
-    color: #fefefd;
-    text-align: center;
+
+/* ---------- Section headings ---------- */
+
+.our,
+.head1,
+.head3,
+.head4,
+.head5,
+.head6,
+.head7 {
+  padding: 48px 16px 10px;
+  text-align: center;
+  color: var(--gold);
 }
-.final{
-    /* cart section styling */
-     margin: 0 auto;             
-    width: 50%;                  
-    border: 3px solid #FFD700;    
-    padding: 20px;               
-    text-align: center;          
-    background-color: #111;      
-    color: #FFD700;               
-    border-radius: 10px;         
+
+.head7 {
+  padding: 0 0 24px;
 }
-.final button{
-    /* cart buttons styling */
-    background-color: #FFD700; 
-  color: #000;                
-  padding: 12px 24px;        
-  border: none;               
-  border-radius: 6px;          
-  font-size: 16px;             
-  font-weight: bold;           
-  cursor: pointer;             
-  transition: 0.3s ease; 
-  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+
+.our h2,
+.head1 h2,
+.head3 h2,
+.head4 h2,
+.head5 h2,
+.head6 h2,
+.head7 h2 {
+  display: inline-block;
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--gold);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
 }
-.final button:hover {
-  /* hover effect for cart buttons */
-  background-color: #FFA500;   
-  color: #fff;              
-             
+
+.our p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: 1px;
 }
-#cart {   
-    /* cart list styling */    
-    padding: 0;
-    margin: 0;
-    text-align: left;          
+
+/* ---------- Menu grids ---------- */
+
+.allitem,
+.starters,
+.non-veg-starters,
+.vegm,
+.nonm,
+.tan,
+.des,
+.beverage {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  width: min(1400px, 100% - 32px);
+  margin: 0 auto;
+  padding: 24px 0 40px;
+  align-items: stretch;
 }
+
+/* ---------- Menu cards ---------- */
+
+:is(.item1, .item2, .item3, .item4, .item5,
+    .s1, .s2, .s3, .s4, .s5,
+    .nv1, .nv2, .nv3, .nv4, .nv5,
+    .vg1, .vg2, .vg3, .vg4, .vg5,
+    .non1, .non2, .non3, .non4, .non5,
+    .t1, .t2, .t3, .t4, .t5,
+    .d1, .d2, .d3, .d4, .d5,
+    .b1, .b2, .b3, .b4, .b5) {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  text-align: center;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+:is(.item1, .item2, .item3, .item4, .item5,
+    .s1, .s2, .s3, .s4, .s5,
+    .nv1, .nv2, .nv3, .nv4, .nv5,
+    .vg1, .vg2, .vg3, .vg4, .vg5,
+    .non1, .non2, .non3, .non4, .non5,
+    .t1, .t2, .t3, .t4, .t5,
+    .d1, .d2, .d3, .d4, .d5,
+    .b1, .b2, .b3, .b4, .b5):hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+}
+
+/* ---------- Food images, price, button ---------- */
+
+:is(.allitem, .starters, .non-veg-starters, .vegm,
+    .nonm, .tan, .des, .beverage) img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+:is(.allitem, .starters, .non-veg-starters, .vegm,
+    .nonm, .tan, .des, .beverage) p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+:is(.allitem, .starters, .non-veg-starters, .vegm,
+    .nonm, .tan, .des, .beverage) button {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* ---------- Cart ---------- */
+
+.final {
+  width: min(700px, 100% - 32px);
+  margin: 48px auto;
+  padding: 24px;
+  text-align: center;
+  background: var(--surface);
+  border: 2px solid var(--gold);
+  border-radius: 14px;
+}
+
+.final h2 {
+  margin-bottom: 16px;
+  color: var(--gold);
+}
+
+#cart {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
 #cart li {
-    /* individual cart item */
-    background-color: #222;    
-    color: white;             
-    margin: 5px 0;            
-    padding: 8px 12px;         
-    border-radius: 6px;        
-    
-}
-.final h3{
-    /* total price styling */
-     background-color: #222;    
-    color: #FFD700;             
-    margin: 5px 0;            
-    padding: 8px 12px;         
-    border-radius: 6px;        
-}
-.final input{
-    /* address input box */
-    background-color: #222;
-    color: white;
-    text-align: left;
-}
-.allcr{
-    /* customer review section */
-    background-color: #222;    
-     padding: 15px;
-    color: #000;
-    margin-top: 40px;
-    
-}
-.head7{
-    /* review heading */
-    font-family: cursive;
-    color: #ffd700;
-    text-align:center;
-}
-.cr{
-    
-    display: grid;
-    grid-template-columns: repeat(3,1fr); /* grid for reviews */
-    align-items: center;
-    gap: 15px;
-    
-}
-/* individual review blocks */
-.cr1{
-    padding: 110px;
-    color: #fefefd;
-    text-align: center;
-}
-.cr2{
-    padding: 110px;
-    color: #fefefd;
-    text-align: center;
-}
-.cr3{
-   padding: 110px;
-   color: #fefefd; 
-   text-align: center;
+  margin: 8px 0;
+  padding: 10px 14px;
+  background: var(--surface-2);
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.95rem;
 }
 
+.final h3 {
+  margin: 16px 0;
+  padding: 12px;
+  background: var(--surface-2);
+  border-radius: 8px;
+  color: var(--gold);
+}
+
+.final label {
+  display: block;
+  margin: 16px 0 8px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.final input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  background: var(--surface-2);
+  color: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.final input::placeholder {
+  color: var(--muted);
+}
+
+#result {
+  margin-top: 14px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* ---------- Reviews ---------- */
+
+.allcr {
+  margin-top: 56px;
+  padding: 48px 16px 64px;
+  background: var(--surface);
+}
+
+.cr {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: min(1100px, 100% - 32px);
+  margin: 0 auto;
+}
+
+.cr1,
+.cr2,
+.cr3 {
+  padding: 28px;
+  text-align: center;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.cr img {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 16px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+}
+
+.cr p {
+  margin: 0 0 14px;
+  font-size: 0.98rem;
+}
+
+.cr span {
+  color: var(--gold);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1200px) {
+  .allitem, .starters, .non-veg-starters, .vegm,
+  .nonm, .tan, .des, .beverage {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .allitem, .starters, .non-veg-starters, .vegm,
+  .nonm, .tan, .des, .beverage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .head {
+    padding-bottom: 40px;
+  }
+
+  .navbar {
+    gap: 8px 14px;
+    padding: 12px;
+  }
+
+  .navbar a {
+    font-size: 0.85rem;
+  }
+
+  .head2 {
+    padding-top: 42px;
+  }
+
+  .final {
+    padding: 18px;
+  }
+
+  .cr1, .cr2, .cr3 {
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .allitem, .starters, .non-veg-starters, .vegm,
+  .nonm, .tan, .des, .beverage {
+    grid-template-columns: 1fr;
+  }
+}
