@@ -3,6 +3,8 @@ let cart = JSON.parse(localStorage.getItem("cart")) || [];
 function online() {
   document.getElementById("add").textContent =
     "Choose your food below, add it to the cart, and press Buy.";
+
+  document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
 }
 
 function saveCart() {
